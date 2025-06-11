@@ -163,7 +163,7 @@ const sendMessage = async (content) => {
   let totalContent = ''
   
   try {
-    const reader = await chatAPI.sendDaMaiMessage(messageContent, currentChatId.value)
+    const reader = await chatAPI.sendAssistantMessage(messageContent, currentChatId.value)
     const decoder = new TextDecoder('utf-8')
     
     while (true) {
