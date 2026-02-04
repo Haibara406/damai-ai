@@ -8,9 +8,8 @@ import org.dromara.easyes.annotation.rely.FieldType;
 import org.dromara.easyes.annotation.rely.IdType;
 
 /**
- * @program: 大麦-ai智能服务项目。 添加 阿星不是程序员 微信，添加时备注 ai 来获取项目的完整资料 
  * @description: ES日志文档实体类 - 对应 damai-logs-* 索引
- * @author: 阿星不是程序员
+ * @author: haibaraiii
  **/
 @Data
 @IndexName(value = "damai-logs-*", keepGlobalPrefix = true)

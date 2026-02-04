@@ -2,6 +2,7 @@ package org.javaup.mcp.tool;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import jakarta.annotation.Resource;
 import lombok.Data;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -22,15 +23,15 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 /**
- * @program: 大麦-ai智能服务项目。 添加 阿星不是程序员 微信，添加时备注 ai 来获取项目的完整资料 
  * @description: 日志查询MCP工具类 - 通过 ES 查询微服务日志，支持 traceId 链路追踪
- * @author: 阿星不是程序员
+ * @author: haibaraiii
  **/
 @Slf4j
 @Service
 @RequiredArgsConstructor
 public class LogQueryMcpTool {
 
+    @Resource
     private final LogMapper logMapper;
     
     private final ObjectMapper objectMapper;

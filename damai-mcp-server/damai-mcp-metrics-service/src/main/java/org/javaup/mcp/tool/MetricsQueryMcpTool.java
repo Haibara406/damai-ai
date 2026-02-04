@@ -22,9 +22,8 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 /**
- * @program: 大麦-ai智能服务项目。 添加 阿星不是程序员 微信，添加时备注 ai 来获取项目的完整资料 
  * @description: 监控指标MCP工具类 - 通过 Prometheus API 查询 JVM、内存、线程等指标
- * @author: 阿星不是程序员
+ * @author: haibaraiii
  **/
 @Slf4j
 @Service

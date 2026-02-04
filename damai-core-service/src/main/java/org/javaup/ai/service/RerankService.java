@@ -11,9 +11,8 @@ import java.util.*;
 import java.util.stream.Collectors;
 
 /**
- * @program: 大麦-ai智能服务项目。 添加 阿星不是程序员 微信，添加时备注 ai 来获取项目的完整资料
  * @description: Rerank重排序服务 - 对召回结果进行二次精排
- * @author: 阿星不是程序员
+ * @author: haibaraiii
  **/
 @Slf4j
 @Service

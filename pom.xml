@@ -127,18 +127,6 @@
         </license>
     </licenses>
 
-    <scm>
-        <url>https://gitee.com/shining-stars-l/damai-ai</url>
-        <connection>scm:git:git@gitee.com:shining-stars-l/damai-ai.git</connection>
-        <developerConnection>scm:git:git@gitee.com:shining-stars-l/damai-ai.git</developerConnection>
-        <tag>v${project.version}</tag>
-    </scm>
 
-    <developers>
-        <developer>
-            <name>阿星不是程序员</name>
-            <email>1031900093@qq.com</email>
-        </developer>
-    </developers>
 
 </project>

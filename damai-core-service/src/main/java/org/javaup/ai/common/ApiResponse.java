@@ -8,9 +8,8 @@ import org.javaup.ai.enums.BaseCode;
 import java.io.Serializable;
 
 /**
- * @program: 大麦-ai智能服务项目。 添加 阿星不是程序员 微信，添加时备注 ai 来获取项目的完整资料 
  * @description: 接口返回体基础类 dto
- * @author: 阿星不是程序员
+ * @author: haibaraiii
  **/
 @Data
 @Schema(title="ApiResponse", description ="数据响应规范结构")
