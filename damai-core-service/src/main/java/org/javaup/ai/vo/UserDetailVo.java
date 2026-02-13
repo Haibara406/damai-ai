@@ -11,7 +11,7 @@ import lombok.Data;
 @Schema(title="UserDetailVo", description ="用户数据")
 public class UserDetailVo {
     
-    @Schema(name ="id", type ="String", description ="用户id")
+    @Schema(name ="id", type ="Long", description ="用户id")
     private Long id;
     
     @Schema(name ="name", type ="String", description ="用户名字")

@@ -21,10 +21,10 @@ public class ProgramDetailVo implements Serializable {
     @Schema(name ="id", type ="Long", description ="主键id")
     private Long id;
 
-    @Schema(name ="title", type ="Long", description ="标题")
+    @Schema(name ="title", type ="String", description ="标题")
     private String title;
 
-    @Schema(name ="actor", type ="Long", description ="艺人")
+    @Schema(name ="actor", type ="String", description ="艺人")
     private String actor;
 
     @Schema(name ="place", type ="String", description ="地点")
@@ -34,13 +34,13 @@ public class ProgramDetailVo implements Serializable {
     @Schema(name ="areaId", type ="Long", description ="区域id")
     private Long areaId;
 
-    @Schema(name ="areaName", type ="Long", description ="区域名字")
+    @Schema(name ="areaName", type ="String", description ="区域名字")
     private String areaName;
 
     @Schema(name ="programCategoryId", type ="Long", description ="节目类型表id")
     private Long programCategoryId;
 
-    @Schema(name ="programCategoryName", type ="Long", description ="节目类型表名字")
+    @Schema(name ="programCategoryName", type ="String", description ="节目类型表名字")
     private String programCategoryName;
 
     @Schema(name ="parentProgramCategoryId", type ="Long", description ="父节目类型表id")

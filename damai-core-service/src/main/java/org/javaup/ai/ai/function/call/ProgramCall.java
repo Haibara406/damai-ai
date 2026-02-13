@@ -33,17 +33,29 @@ public class ProgramCall {
     private ProgramMapper programMapper;
     
     public List<ProgramSearchVo> recommendList(ProgramRecommendFunctionDto programRecommendFunctionDto){
-        LambdaEsQueryWrapper<ProgramSearchVo> wrapper = EsWrappers.lambdaQuery(ProgramSearchVo.class)
-                .eq(StringUtil.isNotEmpty(programRecommendFunctionDto.getAreaName()), ProgramSearchVo::getAreaName, programRecommendFunctionDto.getAreaName())
-                .eq(StringUtil.isNotEmpty(programRecommendFunctionDto.getProgramCategory()), ProgramSearchVo::getParentProgramCategoryName, programRecommendFunctionDto.getProgramCategory());
+        LambdaEsQueryWrapper<ProgramSearchVo> wrapper = EsWrappers.lambdaQuery(ProgramSearchVo.class);
+        // 使用matchQuery对text字段进行模糊匹配
+        if (StringUtil.isNotEmpty(programRecommendFunctionDto.getAreaName())) {
+            wrapper.match(ProgramSearchVo::getAreaName, programRecommendFunctionDto.getAreaName());
+        }
+        if (StringUtil.isNotEmpty(programRecommendFunctionDto.getProgramCategory())) {
+            wrapper.match(ProgramSearchVo::getParentProgramCategoryName, programRecommendFunctionDto.getProgramCategory());
+        }
         return programMapper.selectList(wrapper);
     }
 
     public List<ProgramSearchVo> search(ProgramSearchFunctionDto programSearchFunctionDto){
-        LambdaEsQueryWrapper<ProgramSearchVo> wrapper = EsWrappers.lambdaQuery(ProgramSearchVo.class)
-                .eq(StringUtil.isNotEmpty(programSearchFunctionDto.getCityName()), ProgramSearchVo::getAreaName, programSearchFunctionDto.getCityName())
-                .eq(StringUtil.isNotEmpty(programSearchFunctionDto.getActor()), ProgramSearchVo::getActor, programSearchFunctionDto.getActor())
-                .ge(Objects.nonNull(programSearchFunctionDto.getShowTime()), ProgramSearchVo::getShowTime, programSearchFunctionDto.getShowTime());
+        LambdaEsQueryWrapper<ProgramSearchVo> wrapper = EsWrappers.lambdaQuery(ProgramSearchVo.class);
+        // 使用matchQuery对text字段进行模糊匹配
+        if (StringUtil.isNotEmpty(programSearchFunctionDto.getCityName())) {
+            wrapper.match(ProgramSearchVo::getAreaName, programSearchFunctionDto.getCityName());
+        }
+        if (StringUtil.isNotEmpty(programSearchFunctionDto.getActor())) {
+            wrapper.match(ProgramSearchVo::getActor, programSearchFunctionDto.getActor());
+        }
+        if (Objects.nonNull(programSearchFunctionDto.getShowTime())) {
+            wrapper.ge(ProgramSearchVo::getShowTime, programSearchFunctionDto.getShowTime());
+        }
         return programMapper.selectList(wrapper);
     }
 

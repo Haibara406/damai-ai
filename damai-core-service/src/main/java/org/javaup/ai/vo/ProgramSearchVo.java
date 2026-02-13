@@ -5,6 +5,7 @@ import lombok.Data;
 import org.dromara.easyes.annotation.IndexField;
 import org.dromara.easyes.annotation.IndexId;
 import org.dromara.easyes.annotation.IndexName;
+import org.dromara.easyes.annotation.rely.FieldType;
 
 import java.io.Serial;
 import java.io.Serializable;
@@ -31,31 +32,34 @@ public class ProgramSearchVo implements Serializable {
     @IndexField("id")
     private Long id;
     
-    @Schema(name ="title", type ="Long", description ="标题")
+    @Schema(name ="title", type ="String", description ="标题")
     private String title;
     
-    @Schema(name ="actor", type ="Long", description ="艺人")
+    @Schema(name ="actor", type ="String", description ="艺人")
+    @IndexField(fieldType = FieldType.KEYWORD)
     private String actor;
     
     @Schema(name ="place", type ="String", description ="地点")
+    @IndexField(fieldType = FieldType.KEYWORD)
     private String place;
 
     @Schema(name ="areaId", type ="Long", description ="区域id")
     private Long areaId;
 
-    @Schema(name ="areaName", type ="Long", description ="区域名字")
+    @Schema(name ="areaName", type ="String", description ="区域名字")
+    @IndexField(fieldType = FieldType.KEYWORD)
     private String areaName;
     
     @Schema(name ="programCategoryId", type ="Long", description ="节目类型表id")
     private Long programCategoryId;
     
-    @Schema(name ="programCategoryName", type ="Long", description ="节目类型表名字")
+    @Schema(name ="programCategoryName", type ="String", description ="节目类型表名字")
     private String programCategoryName;
     
     @Schema(name ="parentProgramCategoryId", type ="Long", description ="父节目类型表id")
     private Long parentProgramCategoryId;
     
-    @Schema(name ="parentProgramCategoryName", type ="Long", description ="父节目类型表名字")
+    @Schema(name ="parentProgramCategoryName", type ="String", description ="父节目类型表名字")
     private String parentProgramCategoryName;
     
     @Schema(name ="showTime", type ="Date", description ="演出时间")

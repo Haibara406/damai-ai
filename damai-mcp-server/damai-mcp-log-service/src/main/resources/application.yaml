@@ -29,7 +29,7 @@ easy-es:
   address: 127.0.0.1:9200
   # 如果ES有认证，配置用户名密码
   username: elastic
-  password: elastic
+  password: Ww249260523..
   # 全局索引前缀（可选）
   global-config:
     # 不使用全局前缀，因为索引名已经是 damai-logs-*
